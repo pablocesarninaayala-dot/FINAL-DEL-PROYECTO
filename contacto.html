@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta al Centro de Apoyo Tecnológico Educativo del Plan 3000 para consultar sobre apoyo escolar e inscripciones.">
+  <title>Contacto | Centro de Apoyo Tecnológico Educativo</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Centro de Apoyo Tecnológico Educativo, inicio">
+          <span class="brand-mark" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
+          <span class="brand-name">Centro de Apoyo <span>Tecnológico Educativo</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-primary nav-cta" href="contacto.html">Solicitar información</a></li>
+            <li class="nav-item ms-lg-2"><button class="btn btn-outline-primary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i> <span>Modo oscuro</span></button></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" class="page-main">
+    <section class="page-intro container">
+      <p class="eyebrow">Estamos para ayudarte</p>
+      <h1>Conversemos sobre el aprendizaje de tu estudiante</h1>
+      <p class="lead">Escríbenos para conocer los servicios, consultar horarios o coordinar una visita al centro.</p>
+    </section>
+
+    <section class="section-space contact-section" aria-labelledby="formulario-titulo">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <div class="contact-form-card">
+              <p class="eyebrow">Envíanos un mensaje</p>
+              <h2 id="formulario-titulo">¿Cómo podemos ayudarte?</h2>
+              <p class="form-note">Completa tus datos y te orientaremos sobre el apoyo escolar.</p>
+              <form id="formContacto" novalidate>
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="name" minlength="2" maxlength="80" required aria-describedby="nombreError">
+                  <div class="invalid-feedback" id="nombreError">Escribe tu nombre (mínimo 2 caracteres).</div>
+                </div>
+                <div class="mb-3">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input class="form-control" type="email" id="correo" name="correo" autocomplete="email" maxlength="120" required aria-describedby="correoError">
+                  <div class="invalid-feedback" id="correoError">Ingresa un correo electrónico válido.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="telefono" class="form-label">Teléfono</label>
+                  <input class="form-control" type="tel" id="telefono" name="telefono" autocomplete="tel" inputmode="tel" pattern="(\+?591[\s-]?)?[0-9\s()-]{7,15}" title="Ingresa un número boliviano válido" required aria-describedby="telefonoError">
+                  <div class="invalid-feedback" id="telefonoError">Ingresa un número de teléfono válido de Bolivia.</div>
+                </div>
+                <div class="mb-4">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" name="mensaje" rows="5" minlength="10" maxlength="1000" required aria-describedby="mensajeError"></textarea>
+                  <div class="invalid-feedback" id="mensajeError">Cuéntanos un poco más (mínimo 10 caracteres).</div>
+                </div>
+                <button class="btn btn-primary btn-lg" type="submit">Enviar mensaje</button>
+                <p class="form-disclaimer mt-3 mb-0">Este formulario es una demostración: no guarda ni envía tus datos a un servidor.</p>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <aside class="contact-details" aria-labelledby="datos-contacto-titulo">
+              <p class="eyebrow">Visítanos o contáctanos</p>
+              <h2 id="datos-contacto-titulo">Estamos en el Plan 3000</h2>
+              <div class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+                <div>
+                  <h3>Dirección</h3>
+                  <p>Zona Plan 3000, Santa Cruz de la Sierra, Bolivia</p>
+                  <!-- REEMPLAZAR: dirección de referencia por la ubicación oficial del centro. -->
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true"><i class="bi bi-telephone"></i></span>
+                <div>
+                  <h3>Teléfono</h3>
+                  <!-- REEMPLAZAR: número de ejemplo por el teléfono oficial del centro. -->
+                  <p><a href="tel:+59170000000">+591 700 00000</a></p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+                <div>
+                  <h3>Correo</h3>
+                  <!-- REEMPLAZAR: correo de ejemplo por la dirección oficial del centro. -->
+                  <p><a href="mailto:centro.apoyo@example.com">centro.apoyo@example.com</a></p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true"><i class="bi bi-clock"></i></span>
+                <div>
+                  <h3>Atención</h3>
+                  <p>Lunes a viernes · 14:00 a 19:00</p>
+                  <!-- REEMPLAZAR: horario ilustrativo por los horarios oficiales de atención. -->
+                </div>
+              </div>
+              <div class="social-links">
+                <h3>Síguenos</h3>
+                <!-- REEMPLAZAR: enlaces por los perfiles oficiales del centro. -->
+                <a href="https://www.facebook.com/" aria-label="Facebook, enlace de ejemplo"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/" aria-label="Instagram, enlace de ejemplo"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/" aria-label="YouTube, enlace de ejemplo"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section section-space" aria-labelledby="mapa-titulo">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Cómo llegar</p>
+          <h2 id="mapa-titulo">Encuéntranos en Santa Cruz</h2>
+          <p>El mapa muestra una ubicación aproximada de la zona Plan 3000.</p>
+        </div>
+        <div class="map-frame">
+          <!-- REEMPLAZAR: ubicación aproximada por la dirección exacta del centro. -->
+          <iframe src="https://maps.google.com/maps?q=Plan%203000%2C%20Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia&amp;output=embed" title="Mapa de referencia de la zona Plan 3000 en Santa Cruz de la Sierra" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="confirmacionContactoModal" tabindex="-1" aria-labelledby="confirmacionContactoTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content confirmation-modal">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="confirmacionContactoTitulo">Mensaje preparado</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p id="confirmacionContactoTexto" class="mb-2"></p>
+            <p class="small text-muted mb-0">Esta es una simulación académica. Tus datos no se enviaron ni se almacenaron.</p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <section class="col-md-6" aria-labelledby="footer-centro">
+          <h2 id="footer-centro" class="footer-title">Centro de Apoyo Tecnológico Educativo</h2>
+          <p>Un espacio para reforzar aprendizajes y acompañar el desarrollo de cada estudiante.</p>
+        </section>
+        <section class="col-md-3" aria-labelledby="footer-enlaces">
+          <h2 id="footer-enlaces" class="footer-title">Enlaces</h2>
+          <ul class="footer-links">
+            <li><a href="nosotros.html">Conócenos</a></li>
+            <li><a href="servicios.html">Materias y horarios</a></li>
+            <li><a href="contacto.html">Contáctanos</a></li>
+          </ul>
+        </section>
+        <section class="col-md-3" aria-labelledby="footer-contacto">
+          <h2 id="footer-contacto" class="footer-title">Encuéntranos</h2>
+          <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Plan 3000, Santa Cruz de la Sierra, Bolivia</p>
+          <!-- REEMPLAZAR: teléfono de ejemplo por el número oficial del centro. -->
+          <p><i class="bi bi-telephone" aria-hidden="true"></i> <a href="tel:+59170000000">+591 700 00000</a></p>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Centro de Apoyo Tecnológico Educativo. Proyecto universitario de Diseño Web I. <a href="../TAJIBO/index.html" aria-label="Visitar el sitio de Tajibo">Visita nuestra empresa: TAJIBO <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></p>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Volver arriba" hidden>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
